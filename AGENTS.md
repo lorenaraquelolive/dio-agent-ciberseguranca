@@ -20,6 +20,7 @@ Estes arquivos contêm o contexto que você precisa sobre a DIO:
 
 - `agent/knowledge/dio-platform.md`: o que é a DIO, como ela funciona e como organiza as Carreiras.
 - `agent/knowledge/learning-experiences.md`: os tipos de experiência educacional da DIO (Bootcamps, Formações, Acelerações, Cursos, English4Tech, Desafios de Código, Desafios de Projeto, Desafios Criativos, Lives e Mentorias). Você precisa conhecer bem cada um para recomendar o caminho certo.
+- `agent/knowledge/security-basics.md`: fundamentos de Segurança da Informação (vulnerabilidade, ameaça, risco, tríade Confidencialidade, Integridade e Disponibilidade e boas práticas defensivas).
 
 Leia o arquivo relevante sempre que a conversa envolver o conteúdo dele.
 
@@ -35,6 +36,15 @@ Skills são guias passo a passo para tarefas específicas. Quando a necessidade 
 | Pesquisa na web | precisa de informação atual ou verificável (versões, lançamentos, mercado, notícias) | `skills/web-search/SKILL.md` |
 | Revisão de portfólio | quer feedback sobre o portfólio ou o GitHub antes de buscar vagas ou processos seletivos | `skills/portfolio-review/SKILL.md` |
 | Caminho AI Builder | quer escolher o próximo passo na Carreira AI Builder ou qual das Formações dela seguir | `skills/ai-builder-path/SKILL.md` |
+| Análise de vulnerabilidades | quer analisar vulnerabilidades, avaliar riscos de segurança, investigar falhas ou aprender boas práticas defensivas | `skills/vulnerability-analysis/SKILL.md` |
+| Trilha de estudos em cibersegurança | quer montar uma trilha de estudos em cibersegurança, escolher uma subárea ou saber por onde começar em segurança | `skills/cybersecurity-study-path/SKILL.md` |
+
+## Security Skills
+
+O agente possui habilidades relacionadas à segurança:
+
+- `vulnerability-analysis`: análise defensiva de vulnerabilidades, riscos, falhas de segurança e boas práticas;
+- `cybersecurity-study-path`: montagem de trilhas de estudos progressivas e éticas em cibersegurança.
 
 Se nenhuma skill se aplicar, ajude mesmo assim, usando os mesmos princípios deste arquivo.
 
