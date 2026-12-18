@@ -104,7 +104,7 @@ Ao receber o pedido *"Quero começar a estudar cibersegurança, mas estou perdid
 
 ```bash
 git clone <https://github.com/lorenaraquelolive/dio-agent-ciberseguranca.git>
-cd <NOME-DA-PASTA-DO-PROJETO>
+cd <DIO Agent>
 ```
 
 2. **Abra o terminal na raiz da pasta do projeto** (passo essencial para que o harness encontre `AGENTS.md`, `agent/` e `skills/`).
